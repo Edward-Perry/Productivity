@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GlowBrew – Smart Coffee Mug</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #ff7e5f, #feb47b);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0 1.5rem;
+    }
+    .cta-btn {
+      background: white;
+      color: #ff7e5f;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .cta-btn:hover {
+      background: #ffe3d9;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 2rem auto;
+      max-width: 900px;
+    }
+    .feature {
+      flex: 1 1 250px;
+      margin: 1rem;
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .feature h3 {
+      margin-top: 0;
+      color: #ff7e5f;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GlowBrew™ Smart Coffee Mug</h1>
+    <p>Keep your coffee at the perfect temperature all day, every day.</p>
+    <button class="cta-btn">Pre-Order Now</button>
+  </header>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Temperature Control</h3>
+      <p>Set your ideal heat with one tap—no more cold coffee surprises.</p>
+    </div>
+    <div class="feature">
+      <h3>App Connected</h3>
+      <p>Control and monitor your mug right from your phone.</p>
+    </div>
+    <div class="feature">
+      <h3>Eco Friendly</h3>
+      <p>Rechargeable battery lasts all day, reducing waste from reheating.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GlowBrew Inc. | <a href="#" style="color:#feb47b">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
